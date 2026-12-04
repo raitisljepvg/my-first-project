@@ -1,0 +1,3 @@
+Futbols
+Mūzika
+Datorspēles
